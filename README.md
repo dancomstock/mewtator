@@ -19,6 +19,10 @@ Download here:
 - Multi-language support
 - Import/export modlists
 
+## Included mods
+
+Ships with `modexample1` and `MewtatorIntro` in the `mods` folder by default, these mods are supplementary and can be disabled or removed freely without any problems if desired!
+
 ## DLL Mod Support
 
 Mewtator supports DLL-based mods through integration with Mewjector (external DLL chainloader).

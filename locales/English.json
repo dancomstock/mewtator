@@ -91,7 +91,6 @@
     "custom_launch_options": "Custom Launch Options",
     "dev_mode": "Enable Dev Mode (-dev_mode true)",
     "debug_console": "Enable Debug Console (-enable_debugconsole true)",
-    "mewtator_intro": "Enable Mewtator custom game intro",
     "mod_overrides": "Mod Launch Settings Overrides",
     "savefile_suffix_override": "Savefile Suffix Override",
     "inherit_save_override": "Inherit Save Override",

@@ -28,7 +28,6 @@ a = Analysis(
     datas=[
         (str(PROJECT_ROOT / 'locales'), 'locales'),
         (str(PROJECT_ROOT / 'assets'), 'assets'),
-        (str(PROJECT_ROOT / 'bundled_mods'), 'bundled_mods'),
     ] + sv_datas,
     hiddenimports=hiddenimports,
     hookspath=[],
@@ -71,7 +70,7 @@ coll = COLLECT(
 )
 
 DIST_DIR = Path(DISTPATH) / 'Mewtator'
-for folder_name in ('locales', 'assets', 'bundled_mods'):
+for folder_name in ('locales', 'assets', 'mods'):
     source_dir = PROJECT_ROOT / folder_name
     target_dir = DIST_DIR / folder_name
     if target_dir.exists():

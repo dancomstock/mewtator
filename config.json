@@ -8,7 +8,6 @@
     "debug_console_enabled": false,
     "close_on_launch": false,
     "dll_injection_enabled": true,
-    "mewtator_intro_enabled": true,
     "use_generic_font": false,
     "linux_allow_undefined_steam_runtime_or_proton": false,
     "linux_steam_gameoverlayrenderer_disabled": false,

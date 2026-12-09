@@ -104,7 +104,6 @@
     "dll_injection_warning": "⚠ Security: Only load DLL cargo from trusted ports",
     "mewjector_link_text": "Get Mewjector: ",
     "mewjector_url_display": "nexusmods.com/mewgenics/mods/218",
-    "mewtator_intro": "Hoist Mewtator's Custom Game Intro",
     "linux_steam_runtime_path": "Steam Engine",
     "linux_proton_path": "Wine Hold",
     "linux_allow_undefined_steam_runtime_or_proton": "Allow sailing without Steam Linux Runtime or Proton",

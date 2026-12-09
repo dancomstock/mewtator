@@ -104,7 +104,6 @@
     "dll_injection_warning": "⚠ Bezpieczeństwo: instaluj mody DLL tylko z zaufanych źródeł",
     "mewjector_link_text": "Pobierz Mewjector: ",
     "mewjector_url_display": "nexusmods.com/mewgenics/mods/218",
-    "mewtator_intro": "Włącz niestandardowe intro gry Mewtator",
     "linux_steam_runtime_path": "Steam Linux Runtime",
     "linux_proton_path": "Proton",
     "linux_allow_undefined_steam_runtime_or_proton": "Zezwól na uruchamianie bez środowiska uruchomieniowego Steam Linux lub Proton",

@@ -104,7 +104,6 @@
     "dll_injection_warning": "⚠ セキュリティ：信頼できるソースの DLL Mod のみインストールしてください",
     "mewjector_link_text": "Mewjector を入手：",
     "mewjector_url_display": "nexusmods.com/mewgenics/mods/218",
-    "mewtator_intro": "Mewtator カスタムゲームイントロを有効にする",
     "linux_steam_runtime_path": "Steam Linux Runtime",
     "linux_proton_path": "Proton",
     "linux_allow_undefined_steam_runtime_or_proton": "Steam Linux Runtime または Proton がない場合でも起動を許可する",

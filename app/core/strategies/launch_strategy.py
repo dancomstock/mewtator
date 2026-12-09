@@ -6,7 +6,6 @@ from pathlib import Path
 import shlex
 from app.core.models.config import Config
 from app.utils.logging_utils import get_logger
-from app.utils.resource_utils import resource_path
 from app.core.services.translation_service import TranslationService
 import psutil
 import time
@@ -319,15 +318,12 @@ class ProtonLaunchStrategy(LaunchStrategy):
         
         path_game_dir = Path(game_dir)
         path_mod_folder = Path(config.mod_folder)
-        path_bundled_mods_dir = Path(resource_path("bundled_mods"))
         mod_folder_in_game_dir = path_mod_folder.resolve().is_relative_to(path_game_dir.resolve())
-        bundled_mods_dir_in_game_dir = path_bundled_mods_dir.resolve().is_relative_to(path_game_dir.resolve())
 
         # expose the mod directory under Z:\, in case it was not placed within Mewgenics' directory
         # https://gitlab.steamos.cloud/steamrt/steam-runtime-tools/-/blob/main/docs/slr-for-game-developers.md#making-more-files-available-in-the-container
         steam_compat_mounts = ':'.join(list(dict.fromkeys(str(x.resolve()) for x in [
-            path_mod_folder if not mod_folder_in_game_dir else None,
-            path_bundled_mods_dir if not bundled_mods_dir_in_game_dir else None
+            path_mod_folder if not mod_folder_in_game_dir else None
         ] if x is not None)))
         if steam_compat_mounts:
             env['STEAM_COMPAT_MOUNTS'] = steam_compat_mounts

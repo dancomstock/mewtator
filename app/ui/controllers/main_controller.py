@@ -647,8 +647,7 @@ class MainController:
                 conflict_msg
             )
         
-        user_enabled_paths = self.mod_service.get_enabled_mod_paths(self.mod_list)
-        enabled_paths = self.mod_service.get_launch_mod_paths(self.mod_list, self.config)
+        enabled_paths = self.mod_service.get_enabled_mod_paths(self.mod_list)
 
         mods_missing_modinfo = self.mod_service.get_mods_missing_modinfo(self.mod_list)
         if mods_missing_modinfo:
@@ -692,14 +691,7 @@ class MainController:
                         "Mod %s has no readable requires_version in modinfo.gon",
                         name,
                     )
-        if self.config.mewtator_intro_enabled and user_enabled_paths:
-            logger.info("Bundled Mewtator intro mod enabled: %s", enabled_paths[-1])
-        elif self.config.mewtator_intro_enabled:
-            logger.info("Bundled Mewtator intro mod skipped: no user mods enabled")
-        
-        # The bundled intro lives with Mewtator by design, so Proton's external
-        # mod warning should only consider user-managed mods... - Tim
-        if self.launcher_service.should_warn_external_mods(self.config.game_install_dir, user_enabled_paths):
+        if self.launcher_service.should_warn_external_mods(self.config.game_install_dir, enabled_paths):
             result = self._ask_confirmation(
                 self.translation_service.get("messages.proton_warning_title"),
                 self.translation_service.get("messages.proton_warning_text")
@@ -745,7 +737,7 @@ class MainController:
             )
             return
 
-        enabled_paths = self.mod_service.get_launch_mod_paths(self.mod_list, self.config)
+        enabled_paths = self.mod_service.get_enabled_mod_paths(self.mod_list)
         launch_opts = self.launcher_service.get_launch_options(
             self.config.game_install_dir,
             enabled_paths,

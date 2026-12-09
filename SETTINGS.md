@@ -54,9 +54,6 @@ When checked, appends `-enable_debugconsole true` to the game's launch command, 
 
 The debug console may be accessed by pressing the backtick key (`` ` ``) on a compatible keyboard.
 
-### Enable Mewtator custom game intro (`mewtator_intro_enabled`)
-When checked, Mewtator will load a built-in mod that customizes the game's start sequence.
-
 ### Enable DLL Mod Support (`dll_injection_enabled`)
 When checked, Mewtator will:
 
