@@ -75,4 +75,8 @@ for folder_name in ('locales', 'assets', 'mods'):
     target_dir = DIST_DIR / folder_name
     if target_dir.exists():
         shutil.rmtree(target_dir)
-    shutil.copytree(source_dir, target_dir)
+    shutil.copytree(
+        source_dir,
+        target_dir,
+        ignore=shutil.ignore_patterns("modexample1") if folder_name == "mods" else None,
+    )
